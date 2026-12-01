@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "streamable-http",
+      "url": "https://api.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EVERYINFRA_API_KEY}"
+      },
+      "_setup": {
+        "guide": "Reads the EveryInfra key from the EVERYINFRA_API_KEY environment variable. If it is missing, ask the user to configure it. Listing tools works without a key.",
+        "required": false
+      }
+    }
+  }
+}

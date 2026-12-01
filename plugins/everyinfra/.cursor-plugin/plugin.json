@@ -1,0 +1,45 @@
+{
+  "name": "everyinfra",
+  "displayName": "EveryInfra",
+  "version": "0.4.0",
+  "description": "Structured data from TikTok, Instagram, Amazon, YouTube, X, Reddit, LinkedIn, Google SERP, Xiaohongshu (RedNote) and Douyin in Cursor: 414 data APIs across 90 platforms, 17 web search tools and 52 CAPTCHA types over one remote MCP server. Pay per use from $0.56 per 1,000 calls; failed or empty calls are free.",
+  "author": {
+    "name": "EveryInfra"
+  },
+  "homepage": "https://everyinfra.com/en/docs",
+  "repository": "https://github.com/everyinfra/everyinfra-agent-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "api",
+    "mcp",
+    "everyinfra",
+    "everydata",
+    "everysearch",
+    "search",
+    "research",
+    "structured-data",
+    "bulk-export",
+    "data",
+    "captcha",
+    "phone-number",
+    "email",
+    "proxy"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.cursor.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "EVERYINFRA_API_KEY": {
+        "type": "string",
+        "title": "EveryInfra API key",
+        "description": "Bearer key used only for paid EveryInfra calls. Capability discovery remains public.",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "EVERYINFRA_API_KEY"
+    ]
+  },
+  "logo": "./assets/logo.svg"
+}
